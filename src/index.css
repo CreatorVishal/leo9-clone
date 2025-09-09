@@ -1,0 +1,15 @@
+@import "tailwindcss";
+/* small custom styles */
+:root {
+  --accent: #0ea5e9; /* cyan-500 */
+  --accent-2: #7c3aed; /* purple-600 */
+}
+
+body {
+  @apply bg-gray-50 text-gray-800;
+}
+
+/* remove link underline by default in nav/hero CTA if needed */
+a.no-underline {
+  text-decoration: none;
+}
